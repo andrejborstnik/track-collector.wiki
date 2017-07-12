@@ -1,0 +1,1 @@
+Wiki celotnega projekta je na backend: https://github.com/alenFMF/tracker/wiki
